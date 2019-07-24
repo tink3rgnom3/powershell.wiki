@@ -1,0 +1,1 @@
+This will serve as a handbook mostly on how to fill out CSV sheets to avoid errors.
